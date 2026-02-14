@@ -1,4 +1,4 @@
-# OrderKI
+# MyStoreo
 
 A modern ordering application developed by Third Bracket Ltd.
 
